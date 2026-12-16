@@ -14,7 +14,7 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 import keyboard
 
-APP_VERSION = "9.0.0"
+APP_VERSION = "9.0.1"
 # Where the update files live (must end with /). It holds script.py and version.json.
 UPDATE_BASE_URL = "https://raw.githubusercontent.com/Siamislam0098/ginger-launcher/refs/heads/main/"
 TARGET_EXE = "ginger-2025.exe"
@@ -516,7 +516,7 @@ class LauncherGUI:
         left.pack(side="left")
         tk.Label(left, text="Ginger Launcher", bg=self.BG, fg=self.TEXT,
                  font=self.F_TITLE).pack(anchor="w")
-        tk.Label(left, text="Open all your accounts in one click", bg=self.BG,
+        tk.Label(left, text="update works!", bg=self.BG,
                  fg=self.MUTED, font=self.F_SMALL).pack(anchor="w")
         self.pill = tk.Label(head, text="0 selected", bg=self.CARD, fg=self.ACCENT,
                              font=self.F_SEMI, padx=12, pady=5, highlightthickness=1,
