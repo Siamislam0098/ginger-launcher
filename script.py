@@ -16,7 +16,7 @@ import keyboard
 
 APP_VERSION = "9.0.0"
 # Where the update files live (must end with /). It holds script.py and version.json.
-UPDATE_BASE_URL = "https://raw.githubusercontent.com/Siamislam0038/ginger-launcher/main/"
+UPDATE_BASE_URL = "https://raw.githubusercontent.com/Siamislam0098/ginger-launcher/refs/heads/main/"
 TARGET_EXE = "ginger-2025.exe"
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
